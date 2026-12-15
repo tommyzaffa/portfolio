@@ -679,6 +679,8 @@ DATA_IT = {
     ],
 
     'projects': [
+        {'name': 'Cinemerge', 'label': 'SITO WEB', 'url': 'cinemerge.mergefestival.ch',
+         'desc': "Sito per le proiezioni del lunedì che il Merge Film Festival organizza al Cine…ma di Gordola, a entrata libera e con aperitivo dopo ogni film. Scorrendo, il titolo d'apertura finisce proiettato sullo schermo vero della sala. Il programma del mese sta in un solo file e il sito sceglie da solo il prossimo film in base alla data."},
         {'name': 'Sara Aliscioni', 'label': 'SITO WEB', 'url': 'saraaliscioni.com',
          'desc': "Portfolio di una fotografa di Roma che lavora con reportage e street photography in bianco e nero. Progetti, pubblicazioni, mostre e news stanno in file JSON che Sara modifica da sola con un pannello Pages CMS, senza toccare il codice. Nessun cookie e nessun servizio esterno."},
         {'name': 'Idros Milano Marittima', 'label': 'SITO WEB + PRENOTAZIONI', 'url': 'idrosmilanomarittima.it',
@@ -851,6 +853,8 @@ DATA_EN = {
     ],
 
     'projects': [
+        {'name': 'Cinemerge', 'label': 'WEBSITE', 'url': 'cinemerge.mergefestival.ch',
+         'desc': "Site for the Monday screenings Merge Film Festival runs at the Cine…ma in Gordola, with free entry and an aperitivo after every film. On scroll, the opening title lands on the real screen in a photo of the room. The monthly programme lives in one data file and the site picks the next film by date."},
         {'name': 'Sara Aliscioni', 'label': 'WEBSITE', 'url': 'saraaliscioni.com',
          'desc': "Portfolio for a photographer in Rome working in black-and-white reportage and street photography. Projects, publications, exhibitions and news live in JSON files she edits herself through a Pages CMS panel, without touching the code. No cookies, no third-party services."},
         {'name': 'Idros Milano Marittima', 'label': 'WEBSITE + BOOKINGS', 'url': 'idrosmilanomarittima.it',
