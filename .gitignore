@@ -1,2 +1,5 @@
 .claude/worktrees/
 .DS_Store
+
+# full CV with private data: generated locally, never published
+docs/

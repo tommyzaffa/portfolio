@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js t-night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Software · Thomas Zaffalon</title>
+  <meta name="description" content="Websites, web apps and live event systems by Thomas Zaffalon: festival ticketing, live translated captions, an internal studio platform and client sites.">
+  <meta name="author" content="Thomas Zaffalon">
+  <meta name="keywords" content="Thomas Zaffalon, web developer, websites, web apps, Supabase, Next.js, Stripe, live captions, Merge Film Festival, PoPaCi Studio, Lugano">
+  <meta name="theme-color" content="#0b1222">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.tommyzaffa.com/software/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Thomas Zaffalon">
+  <meta property="og:title" content="Software · Thomas Zaffalon">
+  <meta property="og:description" content="Websites, web apps and live event systems by Thomas Zaffalon: festival ticketing, live translated captions, an internal studio platform and client sites.">
+  <meta property="og:url" content="https://www.tommyzaffa.com/software/">
+  <meta property="og:image" content="https://www.tommyzaffa.com/images/og/apps.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Software · Thomas Zaffalon">
+  <meta name="twitter:description" content="Websites, web apps and live event systems by Thomas Zaffalon: festival ticketing, live translated captions, an internal studio platform and client sites.">
+  <meta name="twitter:image" content="https://www.tommyzaffa.com/images/og/apps.jpg">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tommyzaffa.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Software",
+          "item": "https://www.tommyzaffa.com/software/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "Software · Thomas Zaffalon",
+      "url": "https://www.tommyzaffa.com/software/",
+      "description": "Websites, web apps and live event systems by Thomas Zaffalon: festival ticketing, live translated captions, an internal studio platform and client sites.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://www.tommyzaffa.com/#person"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Merge Film Festival",
+            "url": "https://www.mergefestival.ch"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "PoPaCi Studio",
+            "url": "https://studio.popaci.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "IBSA Forum live captions",
+            "url": "https://tommyzaffa.github.io/ibsa-live-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cinemerge",
+            "url": "https://cinemerge.mergefestival.ch"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Idros Milano Marittima",
+            "url": "https://idrosmilanomarittima.it"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Sara Aliscioni",
+            "url": "https://www.saraaliscioni.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "La Brace",
+            "url": "https://labrace.ch"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Pasta Lovers",
+            "url": "https://pastalovers.com.au"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Echo Maze",
+            "url": "https://www.echomaze.quest"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Samuel Rhawi By Nursel",
+            "url": "https://samuelrhawibynursel.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Ondus Tattoo",
+            "url": "https://www.ondustattoo.ink"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "PoPaCi",
+            "url": "https://www.popaci.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Pronto Pizza da Fabio",
+            "url": "https://www.ristoranteppdafabio.it"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "WeathAff",
+            "url": "https://tommyzaffa.github.io/weathaff/"
+          }
+        ]
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" href="/images/favicon-192.png?v=3" sizes="192x192">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Geist+Mono:wght@300..500&amp;family=Instrument+Serif:ital@0;1&amp;family=Caveat:wght@400..700&amp;display=swap">
+  <link rel="stylesheet" href="/css/main.css?v=25">
+  <script>document.documentElement.classList.replace('no-js', 'js');
+  /* WebKit (Safari, every iOS browser) holds the new page back during a cross-page view
+     transition and shows its hero already half animated: there, pages change without one */
+  (function(u){if(/AppleWebKit/.test(u)&&!/Chrome|Chromium/.test(u)){var s=document.createElement('style');s.textContent='@view-transition{navigation:none}';document.head.appendChild(s)}})(navigator.userAgent);</script>
+</head>
+<body class="p-software">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hdr" data-hdr>
+    <a class="hdr__mark" href="/" aria-label="Thomas Zaffalon, home"><span class="hdr__rec" aria-hidden="true"></span>Thomas Zaffalon</a>
+    <nav class="hdr__nav" aria-label="Main">
+      <a href="/software/" aria-current="page" data-scramble><span data-scramble-text>Software</span><sup>01</sup></a>
+      <a href="/film/" data-scramble><span data-scramble-text>Film</span><sup>02</sup></a>
+      <span class="hdr__sep" aria-hidden="true"></span>
+      <a href="/experience/" data-scramble><span data-scramble-text>Experience</span><sup>03</sup></a>
+      <a href="/education/" data-scramble><span data-scramble-text>Education</span><sup>04</sup></a>
+      <span class="hdr__sep" aria-hidden="true"></span>
+      <a href="/music/" data-scramble><span data-scramble-text>Music</span><sup>05</sup></a>
+      <a href="/contact/" data-scramble><span data-scramble-text>Contact</span><sup>06</sup></a>
+    </nav>
+    <button class="hdr__menu" type="button" data-menu aria-expanded="false" aria-controls="menu"><span>Menu</span><i aria-hidden="true"></i></button>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Main, mobile">
+    <div class="menu__group">
+      <p class="label">Work</p>
+      <ul class="menu__list">
+        <li><a href="/software/" aria-current="page" style="--i:0">Software<span>01</span></a></li>
+        <li><a href="/film/" style="--i:1">Film<span>02</span></a></li>
+      </ul>
+    </div>
+    <div class="menu__group">
+      <p class="label">Background</p>
+      <ul class="menu__list">
+        <li><a href="/experience/" style="--i:2">Experience<span>03</span></a></li>
+        <li><a href="/education/" style="--i:3">Education<span>04</span></a></li>
+      </ul>
+    </div>
+    <div class="menu__group">
+      <p class="label">Other</p>
+      <ul class="menu__list">
+        <li><a href="/music/" style="--i:4">Music<span>05</span></a></li>
+        <li><a href="/contact/" style="--i:5">Contact<span>06</span></a></li>
+      </ul>
+    </div>
+    <div class="menu__foot">
+      <a href="mailto:thomas@tommyzaffa.com">Email</a>
+      <a href="https://github.com/tommyzaffa" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/tommyzaffa" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/tommy.zaffa/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <section class="tx" aria-label="Software">
+      <div class="tx__grid" aria-hidden="true"></div>
+      <div class="tx__head">
+        <p class="label phero__k" data-reveal><b>01</b><span>~/software · 14 projects</span></p>
+        <p class="tx__d" data-reveal>Websites, web apps and live event systems. The terminal is real: type <kbd>help</kbd>.</p>
+      </div>
+      <h1 class="tx__t" data-split="chars">Software</h1>
+
+      <div class="tx__win" data-tilt-term>
+        <div class="term" data-term>
+          <div class="term__bar" aria-hidden="true">
+            <i></i><i></i><i></i>
+            <span class="term__tabs"><b class="is-on">zsh</b><b>software.ts</b><b>README.md</b></span>
+            <span class="term__size" data-term-size>120×32</span>
+          </div>
+          <div class="term__body" data-term-body data-lenis-prevent>
+            <div class="term__out" data-term-out aria-live="polite"></div>
+            <label class="term__line"><span class="term__ps">thomas@lugano <b>~/software</b> %</span><span class="term__field"><input class="term__in" data-term-in type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Terminal, type a command"><span class="term__ghost" data-term-ghost aria-hidden="true"></span></span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="swp">
+
+      <aside class="tree" aria-label="Projects on this page" data-tree>
+        <p class="tree__root">~/software</p>
+        <ol>
+          <li><a href="#merge-film-festival" style="--a:#8f6bff">merge-film-festival</a></li>
+          <li><a href="#popaci-studio" style="--a:#e8c27a">popaci-studio</a></li>
+          <li><a href="#ibsa-live-captions" style="--a:#3fc1c9">ibsa-live-captions</a></li>
+          <li><a href="#cinemerge" style="--a:#ffd84a">cinemerge</a></li>
+          <li><a href="#idros" style="--a:#c8b08a">idros</a></li>
+          <li><a href="#sara-aliscioni" style="--a:#e8e8e8">sara-aliscioni</a></li>
+          <li><a href="#la-brace" style="--a:#d2482c">la-brace</a></li>
+          <li><a href="#more" style="--a:var(--fg)">more/</a></li>
+        </ol>
+        <p class="tree__sub">Client websites, tools for the companies I work with, and two things for myself.</p>
+      </aside>
+
+      <div class="projs">
+
+        <!-- 01 -->
+        <article class="proj" id="merge-film-festival" style="--a:#8f6bff" data-reveal>
+          <div class="proj__glow" aria-hidden="true"></div>
+          <header class="proj__head">
+            <p class="proj__n"><span class="dot"></span>01 · Platform</p>
+            <h2 class="proj__t">Merge Film Festival</h2>
+            <p class="proj__type">Website &amp; platform<br>2026</p>
+          </header>
+          <div class="proj__vis">
+            <figure class="win" data-tilt-in><div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>mergefestival.ch</span></div><div class="win__img"><img src="/images/shots/mff.webp" alt="Merge Film Festival website, home page" width="2000" height="1250" loading="lazy"></div></figure>
+          </div>
+          <div class="proj__body">
+            <div>
+              <p class="proj__d">Everything the festival ran on, from the site in four languages to the vote in the room. First edition: 1 to 4 October 2026, Cinema Lux, Massagno.</p>
+              <div class="proj__links" style="margin-top:26px"><a class="go" href="https://www.mergefestival.ch" target="_blank" rel="noopener" data-cursor="Visit">mergefestival.ch <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+            </div>
+            <div>
+              <dl class="facts">
+                <div><dt>Role</dt><dd>CTO. Design, development, and running it live during the festival.</dd></div>
+                <div><dt>Built</dt><dd>Tickets and passes with cards and TWINT · Accreditations · Google Wallet badges · QR check-in at the doors · Box office · Audience vote · Live translated captions · Tools for the selection committee and juries</dd></div>
+                <div><dt>Stack</dt><dd>Static front end · Supabase (PostgreSQL, Edge Functions) · Stripe · Resend · Soniox</dd></div>
+              </dl>
+              <div class="stats">
+                <div class="stat"><b data-count="180">180</b><span class="label">Accreditations</span></div>
+                <div class="stat"><b data-count="867">867</b><span class="label">Audience votes</span></div>
+                <div class="stat"><b>~<span data-count="1500">1,500</span></b><span class="label">Attendances</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article class="proj" id="popaci-studio" style="--a:#e8c27a" data-reveal>
+          <div class="proj__glow" aria-hidden="true"></div>
+          <header class="proj__head">
+            <p class="proj__n"><span class="dot"></span>02 · Web app</p>
+            <h2 class="proj__t">PoPaCi Studio</h2>
+            <p class="proj__type">Internal platform<br>2026</p>
+          </header>
+          <div class="proj__vis">
+            <figure class="win" data-tilt-in>
+              <div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>studio.popaci.com</span></div>
+              <div class="app" aria-hidden="true">
+                <ul class="app__nav">
+                  <li class="app__brand" style="padding-left:8px">PoPaCi Studio</li>
+                  <li class="is-on">Screenplay</li><li>Boards</li><li>Calendar</li><li>To-dos</li><li>Chat &amp; calls</li><li>Whiteboard</li><li>Festival</li>
+                </ul>
+                <div class="app__main">
+                  <div class="sp">
+                    <p class="sp-sc">INT. SCREENING ROOM. NIGHT</p>
+                    <p>Rows of empty seats. A projector hums somewhere behind the wall.</p>
+                    <p class="sp-ch">DIRECTOR</p>
+                    <p class="sp-dl">One more time, from the top.</p>
+                    <p class="sp-ch">PROJECTIONIST</p>
+                    <p class="sp-dl typing">Rolling.</p>
+                  </div>
+                </div>
+              </div>
+            </figure>
+            <p class="label" style="margin-top:12px">Illustration of the modules. The app itself is private.</p>
+          </div>
+          <div class="proj__body">
+            <div>
+              <p class="proj__d">The internal platform of PoPaCi and Merge Film Festival. A screenplay editor next to the tools a small production company uses every day.</p>
+              <div class="proj__links" style="margin-top:26px"><a class="go" href="https://studio.popaci.com" target="_blank" rel="noopener" data-cursor="Visit">studio.popaci.com <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Role</dt><dd>Full-stack, built from scratch. My first large project.</dd></div>
+              <div><dt>Modules</dt><dd>Screenplay editor with PDF export · Boards · Calendar · To-dos · Chat with video calls · Whiteboard · Festival module: film selection, jury scoring, accreditations, vote results</dd></div>
+              <div><dt>Access</dt><dd>Invitation only, row-level security on every table</dd></div>
+              <div><dt>Stack</dt><dd>Next.js · React · TypeScript · Supabase (PostgreSQL, Auth, RLS)</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article class="proj" id="ibsa-live-captions" style="--a:#3fc1c9" data-reveal>
+          <div class="proj__glow" aria-hidden="true"></div>
+          <header class="proj__head">
+            <p class="proj__n"><span class="dot"></span>03 · Real-time system</p>
+            <h2 class="proj__t">IBSA Forum live captions</h2>
+            <p class="proj__type">Contract<br>Nov 2026</p>
+          </header>
+          <div class="proj__vis">
+            <div class="vis" data-tilt-in>
+              <figure class="win"><div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>tommyzaffa.github.io/ibsa-live-2026</span></div><div class="win__img"><img src="/images/shots/ibsa.webp" alt="IBSA Foundation Forum captions page after the event" width="2000" height="1250" loading="lazy"></div></figure>
+              <div class="capdemo" data-captions-demo aria-hidden="true">
+                <div class="phone"><div class="phone__scr">
+                  <p class="phone__live">Live · IT</p>
+                  <p class="phone__src" data-cap-src></p>
+                  <p class="phone__dst" data-cap-dst></p>
+                </div></div>
+              </div>
+            </div>
+            <p class="label capdemo__note" style="margin-top:56px;text-align:right">Phone: sample captions, not from the event.</p>
+          </div>
+          <div class="proj__body">
+            <div>
+              <p class="proj__d">Forum “Artificial Intelligence in Biomedicine”, 6 November 2026, Campus Est USI-SUPSI, Lugano. A full day of talks in English, followed in Italian on the audience’s phones.</p>
+              <div class="proj__links" style="margin-top:26px"><a class="go" href="https://tommyzaffa.github.io/ibsa-live-2026/?qr=1" target="_blank" rel="noopener" data-cursor="Visit">Captions page <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Client</dt><dd>IBSA Foundation for scientific research, with IDSIA USI-SUPSI, as part of Swiss AI Weeks</dd></div>
+              <div><dt>Flow</dt><dd>Mixer audio → control room → Soniox (speech recognition and translation) → Supabase Edge Functions → phones, through a QR code</dd></div>
+              <div><dt>Glossary</dt><dd>Built on the event’s official translations, so the terms stay consistent</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 04 -->
+        <article class="proj" id="cinemerge" style="--a:#ffd84a" data-reveal>
+          <div class="proj__glow" aria-hidden="true"></div>
+          <header class="proj__head">
+            <p class="proj__n"><span class="dot"></span>04 · Website</p>
+            <h2 class="proj__t">Cinemerge</h2>
+            <p class="proj__type">Weekly cinema, Gordola<br>2026</p>
+          </header>
+          <div class="proj__vis">
+            <figure class="win" data-tilt-in><div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>cinemerge.mergefestival.ch</span></div><div class="win__img"><img src="/images/shots/cinemerge.webp" alt="Cinemerge website, home page" width="2000" height="1250" loading="lazy"></div></figure>
+          </div>
+          <div class="proj__body">
+            <div>
+              <p class="proj__d">Site for the Monday screenings Merge Film Festival runs at the Cine…ma in Gordola. Free entry, aperitivo after every film.</p>
+              <div class="proj__links" style="margin-top:26px"><a class="go" href="https://cinemerge.mergefestival.ch" target="_blank" rel="noopener" data-cursor="Visit">cinemerge.mergefestival.ch <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Detail</dt><dd>On scroll, the opening title lands on the real screen in a photo of the room</dd></div>
+              <div><dt>Content</dt><dd>The monthly programme is one data file. The site picks the next film by date</dd></div>
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript · JSON</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 05 -->
+        <article class="proj" id="idros" style="--a:#c8b08a" data-reveal>
+          <div class="proj__glow" aria-hidden="true"></div>
+          <header class="proj__head">
+            <p class="proj__n"><span class="dot"></span>05 · Website &amp; bookings</p>
+            <h2 class="proj__t">Idros</h2>
+            <p class="proj__type">Restaurant, Milano Marittima<br>Team of two</p>
+          </header>
+          <div class="proj__vis">
+            <figure class="win" data-tilt-in><div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>idrosmilanomarittima.it</span></div><div class="win__img"><img src="/images/shots/idros.webp" alt="Idros website, home page" width="2000" height="1250" loading="lazy"></div></figure>
+          </div>
+          <div class="proj__body">
+            <div>
+              <p class="proj__d">Restaurant site with table bookings, made with a colleague who wanted to move from templates to code. He did the look, I did the technical side.</p>
+              <div class="proj__links" style="margin-top:26px"><a class="go" href="https://idrosmilanomarittima.it" target="_blank" rel="noopener" data-cursor="Visit">idrosmilanomarittima.it <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+            </div>
+            <div>
+              <dl class="facts">
+                <div><dt>My part</dt><dd>SEO · Going live: Vercel, domain, API keys · The booking system · Moving the project to GitHub so we could split the work</dd></div>
+                <div><dt>Stack</dt><dd>Vercel · Supabase · Resend · GitHub</dd></div>
+              </dl>
+              <ol class="flow" aria-label="Booking flow">
+                <li><small>01</small><b>Guest</b><span>asks for a table</span></li>
+                <li><small>02</small><b>Supabase</b><span>stores the request</span></li>
+                <li><small>03</small><b>Staff panel</b><span>accept or decline</span></li>
+                <li><small>04</small><b>Resend</b><span>emails the guest</span></li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06 -->
+        <article class="proj" id="sara-aliscioni" style="--a:#e8e8e8" data-reveal>
+          <div class="proj__glow" aria-hidden="true"></div>
+          <header class="proj__head">
+            <p class="proj__n"><span class="dot"></span>06 · Website</p>
+            <h2 class="proj__t">Sara Aliscioni</h2>
+            <p class="proj__type">Photographer, Rome<br>2026</p>
+          </header>
+          <div class="proj__vis">
+            <figure class="win" data-tilt-in><div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>saraaliscioni.com</span></div><div class="win__img"><img src="/images/shots/sara.webp" alt="Sara Aliscioni website, home page" width="2000" height="1250" loading="lazy"></div></figure>
+          </div>
+          <div class="proj__body">
+            <div>
+              <p class="proj__d">Portfolio for a photographer working in black-and-white reportage and street photography. She updates it herself, without touching the code.</p>
+              <div class="proj__links" style="margin-top:26px"><a class="go" href="https://www.saraaliscioni.com" target="_blank" rel="noopener" data-cursor="Visit">saraaliscioni.com <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Content</dt><dd>Projects, publications, exhibitions and news in JSON files, edited through a Pages CMS panel</dd></div>
+              <div><dt>Privacy</dt><dd>No cookies, no third-party services</dd></div>
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript · Pages CMS</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 07 -->
+        <article class="proj" id="la-brace" style="--a:#d2482c" data-reveal>
+          <div class="proj__glow" aria-hidden="true"></div>
+          <header class="proj__head">
+            <p class="proj__n"><span class="dot"></span>07 · Website</p>
+            <h2 class="proj__t">La Brace</h2>
+            <p class="proj__type">Steakhouse, Manno<br>Bilingual</p>
+          </header>
+          <div class="proj__vis">
+            <figure class="win" data-tilt-in><div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>labrace.ch</span></div><div class="win__img"><img src="/images/shots/labrace.webp" alt="La Brace website, home page" width="2000" height="1250" loading="lazy"></div></figure>
+          </div>
+          <div class="proj__body">
+            <div>
+              <p class="proj__d">Steakhouse and pizzeria near Lugano, specialised in dry-aged meat. The new site replaced their WordPress one.</p>
+              <div class="proj__links" style="margin-top:26px"><a class="go" href="https://labrace.ch" target="_blank" rel="noopener" data-cursor="Visit">labrace.ch <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Built</dt><dd>Scroll-driven video hero · Animated type · Horizontal gallery</dd></div>
+              <div><dt>Content</dt><dd>Menus in a data file the restaurant can update</dd></div>
+              <div><dt>Stack</dt><dd>GSAP · Lenis · HTML · CSS · JavaScript</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- MORE -->
+    <section class="more" id="more">
+      <header class="sec-head">
+        <h2 class="sec-head__t"><span data-split="chars">More</span></h2>
+        <p class="sec-head__m" data-reveal>Smaller sites and two personal projects.</p>
+      </header>
+      <div class="more__grid">
+        <a class="mcard" href="https://pastalovers.com.au" target="_blank" rel="noopener" style="--a:#f2a71b" data-cursor="Visit" data-reveal>
+          <div class="mcard__img" data-url="pastalovers.com.au"><img src="/images/shots/pastalovers.webp" alt="Pasta Lovers website" width="2000" height="1250" loading="lazy"></div>
+          <div class="mcard__head"><h3 class="mcard__t">Pasta Lovers</h3><span class="label mcard__k"><span class="dot"></span>Australia</span></div>
+          <p class="mcard__d">Fresh pasta restaurant. A new site on top of their existing Wix ordering, which kept working.</p>
+        </a>
+        <a class="mcard" href="https://www.echomaze.quest" target="_blank" rel="noopener" style="--a:#5fd1c1;--d:80ms" data-cursor="Play" data-reveal>
+          <div class="mcard__img" data-url="echomaze.quest"><img src="/images/shots/echomaze.webp" alt="Echo Maze start screen" width="2000" height="1250" loading="lazy"></div>
+          <div class="mcard__head"><h3 class="mcard__t">Echo Maze</h3><span class="label mcard__k"><span class="dot"></span>Browser game</span></div>
+          <p class="mcard__d">Single-player metroidvania that runs in the browser. My first game.</p>
+        </a>
+        <a class="mcard" href="https://samuelrhawibynursel.com" target="_blank" rel="noopener" style="--a:#b48a5a;--d:160ms" data-cursor="Visit" data-reveal>
+          <div class="mcard__img" data-url="samuelrhawibynursel.com"><img src="/images/shots/samuel.webp" alt="Samuel Rhawi By Nursel website" width="2000" height="1250" loading="lazy"></div>
+          <div class="mcard__head"><h3 class="mcard__t">Samuel Rhawi</h3><span class="label mcard__k"><span class="dot"></span>Boutique, Lugano</span></div>
+          <p class="mcard__d">Leather goods and luxury clothing. The Swiss home of the Samuel Rhawi maison.</p>
+        </a>
+        <a class="mcard" href="https://www.ondustattoo.ink" target="_blank" rel="noopener" style="--a:#e2261c" data-cursor="Visit" data-reveal>
+          <div class="mcard__img" data-url="ondustattoo.ink"><img src="/images/shots/ondus.webp" alt="Ondus Tattoo website" width="2000" height="1250" loading="lazy"></div>
+          <div class="mcard__head"><h3 class="mcard__t">Ondus Tattoo</h3><span class="label mcard__k"><span class="dot"></span>Studio, Lugano</span></div>
+          <p class="mcard__d">Tattoo and piercing studio. My first client.</p>
+        </a>
+        <a class="mcard" href="https://www.popaci.com" target="_blank" rel="noopener" style="--a:#d9d9d9;--d:80ms" data-cursor="Visit" data-reveal>
+          <div class="mcard__img" data-url="popaci.com"><img src="/images/shots/popaci.webp" alt="PoPaCi website" width="2000" height="1250" loading="lazy"></div>
+          <div class="mcard__head"><h3 class="mcard__t">PoPaCi</h3><span class="label mcard__k"><span class="dot"></span>Production company</span></div>
+          <p class="mcard__d">Site for the company founded by former CISA classmates. Part of my CTO role.</p>
+        </a>
+        <a class="mcard" href="https://www.ristoranteppdafabio.it" target="_blank" rel="noopener" style="--a:#c8282e;--d:160ms" data-cursor="Visit" data-reveal>
+          <div class="mcard__img" data-url="ristoranteppdafabio.it"><img src="/images/shots/prontopizza.webp" alt="Pronto Pizza da Fabio website" width="2000" height="1250" loading="lazy"></div>
+          <div class="mcard__head"><h3 class="mcard__t">Pronto Pizza da Fabio</h3><span class="label mcard__k"><span class="dot"></span>Restaurant</span></div>
+          <p class="mcard__d">A long-running pizzeria with no website before this one. The first site I shipped.</p>
+        </a>
+        <a class="mcard" href="https://tommyzaffa.github.io/weathaff/" target="_blank" rel="noopener" style="--a:#4f7cff" data-cursor="Open" data-reveal>
+          <div class="mcard__img" data-url="tommyzaffa.github.io/weathaff"><img src="/images/shots/weathaff.webp" alt="WeathAff install screen" width="2000" height="1250" loading="lazy"></div>
+          <div class="mcard__head"><h3 class="mcard__t">WeathAff</h3><span class="label mcard__k"><span class="dot"></span>PWA</span></div>
+          <p class="mcard__d">Weather app you install from the browser. My first app.</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="ft">
+    <div class="ft__cta">
+      <p class="label" data-reveal>Get in touch</p>
+      <a class="ft__mail" href="mailto:thomas@tommyzaffa.com" data-cursor="Write" data-reveal><span>thomas@</span><span>tommyzaffa.com</span></a>
+    </div>
+    <div class="ft__grid">
+      <div>
+        <p class="label">Pages</p>
+        <ul>
+          <li><a href="/software/">Software</a></li>
+          <li><a href="/film/">Film</a></li>
+          <li><a href="/experience/">Experience</a></li>
+          <li><a href="/education/">Education</a></li>
+          <li><a href="/music/">Music</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Elsewhere</p>
+        <ul>
+          <li><a href="https://github.com/tommyzaffa" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/tommyzaffa" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/tommy.zaffa/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://t.me/tommyzaffa" target="_blank" rel="noopener">Telegram</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">CV</p>
+        <ul>
+          <li><a href="/cv/CV_Thomas_Zaffalon_EN.pdf" target="_blank" rel="noopener">English, PDF</a></li>
+          <li><a href="/cv/CV_Thomas_Zaffalon_IT.pdf" target="_blank" rel="noopener">Italiano, PDF</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Lugano, CH</p>
+        <p class="ft__time" data-clock>00:00:00</p>
+      </div>
+    </div>
+    <div class="ft__base">
+      <span>&copy; <span data-year>2026</span> Thomas Zaffalon</span>
+      <span>HTML, CSS, WebGL. No framework.</span>
+      <a href="/privacy.html">Privacy</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js" crossorigin="anonymous" defer></script>
+  <script src="/js/term.js?v=25" defer></script>
+  <script src="/js/main.js?v=25" defer></script>
+</body>
+</html>
