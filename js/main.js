@@ -88,6 +88,9 @@
       if (lenis) lenis.stop();
     });
     d.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+    /* the menu hides the page under it: close it when the window grows past the menu layout */
+    const wide = matchMedia('(min-width: 981px)');
+    if (wide.addEventListener) wide.addEventListener('change', e => { if (e.matches) closeMenu(); });
   }
 
   /* ------------------------------------------------------------- text split */

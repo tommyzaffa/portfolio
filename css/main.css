@@ -134,9 +134,11 @@ html.lenis, html.lenis body { height: auto; }
 }
 .skip:focus { transform: none; }
 
-/* film grain over everything */
+/* film grain over the page. It stays under the header and the menu: iOS 26 Safari
+   colours the strips under the clock and the bottom bar from the topmost fixed layer
+   at each edge, and a see-through grain there makes it show the page scrolling instead */
 body::after {
-  content: ""; position: fixed; inset: 0; z-index: 90; pointer-events: none;
+  content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none;
   background-image: var(--grain-img);
   opacity: var(--grain);
 }
@@ -179,7 +181,9 @@ body::after {
   height: 1px; background: var(--line);
   transform: scaleX(0); transform-origin: left; transition: transform 1s var(--ease);
 }
-.hdr.is-scrolled { background: color-mix(in srgb, var(--bg) 93%, transparent); }
+/* solid, not see-through: iOS 26 Safari fills the strip under the clock with the
+   colour of an opaque fixed header at the top, instead of showing the page scrolling */
+.hdr.is-scrolled { background: var(--bg); }
 .hdr.is-scrolled::after { transform: scaleX(1); }
 .hdr__mark {
   display: inline-flex; align-items: center; gap: 10px;
@@ -227,6 +231,10 @@ body::after {
   transition: clip-path .8s var(--ease-io), visibility 0s .8s;
 }
 .menu.is-open { clip-path: inset(0); visibility: visible; transition: clip-path .8s var(--ease-io), visibility 0s; }
+/* iOS 26 Safari keeps showing the page under its bottom bar even below a fixed
+   layer: once the menu has covered the screen, the page under it is hidden too */
+main, .ft { transition: visibility 0s; }
+.menu-open main, .menu-open .ft { visibility: hidden; transition: visibility 0s .8s; }
 .menu__group + .menu__group { margin-top: 26px; }
 .menu__group > .label { margin-bottom: 8px; }
 .menu__list li { overflow: hidden; border-bottom: 1px solid var(--line); }
@@ -323,6 +331,7 @@ a.chip:hover { color: var(--bg); background: var(--fg); border-color: var(--fg);
 .mxi { display: none; }
 html.mx-intro { overflow: hidden; }
 .mx-intro .mxi { display: block; position: fixed; inset: 0; z-index: 90; background: var(--bg); cursor: pointer; }
+html.mx-intro body::after { z-index: 91; }
 .mxi__card { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; text-align: center; animation: mxi-card 1.2s var(--ease) both; }
 .mxi__card span { animation: mxi-card 1.2s var(--ease) .25s both; }
 .mxi__card b { font: 500 clamp(22px, 2.4vw, 34px)/1 var(--sans); letter-spacing: -.03em; }
@@ -1038,7 +1047,8 @@ kbd { font: 500 .86em/1 var(--mono); padding: .18em .45em; border: 1px solid var
   padding: 70px var(--pad) 40px;
 }
 .screen[hidden] { display: none; }
-.screen.is-open { background: rgba(0,0,0,.97); }
+/* opaque, so iOS 26 Safari paints black under the clock and the bottom bar too */
+.screen.is-open { background: #000; }
 .screen__frame {
   width: min(100%, calc((100svh - 140px) * 16 / 9)); aspect-ratio: 16 / 9; background: #000;
   clip-path: inset(50% 0 50% 0); transition: clip-path 1s var(--ease-io) .15s;
