@@ -193,6 +193,8 @@ body::after {
   font: 500 12px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase;
   color: var(--fg-2); transition: color .3s; white-space: nowrap; padding: 8px 0;
 }
+/* a quick click with a small slip of the hand must stay a click, not start a text selection or a link drag */
+.hdr a, [data-scramble] { -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
 .hdr__nav a sup { font-size: 9px; color: var(--fg-4); top: 0; transition: color .3s; }
 .hdr__nav a:hover, .hdr__nav a[aria-current="page"] { color: var(--fg); }
 .hdr__nav a[aria-current="page"] sup { color: var(--ac); }

@@ -221,30 +221,44 @@
 
   /* ------------------------------------------------------------- scramble */
   const GLYPHS = '{}[]<>/\\|=+*#%&$@01;:';
+  /* the letters change inside one text node that stays in place: Safari drops
+     a click when the node under the pointer is swapped between press and release */
   const scramble = (el) => {
     if (el._busy) return;
     const text = el.dataset.text || (el.dataset.text = el.textContent);
+    let node = el.firstChild;
+    if (!node || node.nodeType !== 3 || node.nextSibling) { el.textContent = text; node = el.firstChild; }
+    el._node = node;
     el._busy = true;
+    const run = el._run = (el._run || 0) + 1;
     const t0 = performance.now();
     const dur = 420;
     const step = (now) => {
+      if (el._run !== run) return;
       const k = Math.min(1, (now - t0) / dur);
+      if (k >= 1) { node.data = text; el._busy = false; return; }
       let out = '';
       for (let i = 0; i < text.length; i++) {
         const ch = text[i];
         if (ch === ' ' || i / text.length < k) out += ch;
         else out += GLYPHS[(Math.random() * GLYPHS.length) | 0];
       }
-      el.textContent = out;
-      if (k < 1) requestAnimationFrame(step);
-      else { el.textContent = text; el._busy = false; }
+      node.data = out;
+      requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
+  };
+  /* a press ends the effect at once: the real word shows and nothing moves under the pointer */
+  const settle = (el) => {
+    if (!el._busy) return;
+    el._run++; el._busy = false;
+    el._node.data = el.dataset.text;
   };
   if (fine && !reduce) {
     $$('[data-scramble]').forEach(el => {
       const target = el.querySelector('[data-scramble-text]') || el;
       el.addEventListener('mouseenter', () => scramble(target));
+      el.addEventListener('pointerdown', () => settle(target));
     });
   }
 
