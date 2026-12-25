@@ -14,8 +14,8 @@
 
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const PS = '<span class="term__ps">thomas@lugano <b>~/software</b> %</span>';
-  const PAGES = ['film', 'experience', 'education', 'music', 'contact'];
-  const projects = [...document.querySelectorAll('[data-tree] a')].map((a) => ({
+  const PAGES = ['games', 'film', 'music', 'experience', 'education', 'contact'];
+  const projects = [...document.querySelectorAll('[data-tree] li a')].map((a) => ({
     name: a.textContent.trim().replace(/\/$/, ''),
     id: a.getAttribute('href').slice(1),
     color: a.style.getPropertyValue('--a') || '#cfe0ff',
@@ -115,7 +115,7 @@
     help: () => print([
       ['ls', 'list the projects on this page'],
       ['open <name>', 'jump to a project (Tab completes)'],
-      ['cd <page>', 'film, experience, education, music, contact'],
+      ['cd <page>', 'games, film, music, experience, education, contact'],
       ['cat software.ts', 'me, as an object'],
       ['cat README.md', 'what is on this page'],
       ['img2txt', 'a portrait, in text'],
@@ -138,7 +138,7 @@
     },
     cat: (a) => {
       if (a === 'software.ts') return print(CODE);
-      if (a === 'README.md' || a === 'readme') return print('<span class="o-acc"># software</span>\nClient websites, tools for the companies I work with,\nand two things for myself. Scroll down, or type <span class="o-acc">ls</span>.');
+      if (a === 'README.md' || a === 'readme') return print('<span class="o-acc"># software</span>\nClient websites, tools for the companies I work with,\nand my first app. Scroll down, or type <span class="o-acc">ls</span>.');
       if (a && /portrait/.test(a)) return print('<span class="o-dim">binary file. try</span> img2txt');
       print(`<span class="o-err">cat: ${esc(a || '')}: No such file or directory</span>`);
     },
@@ -161,7 +161,7 @@
     exit: () => print('<span class="o-dim">There is no exit. Scroll down.</span>'),
     vim: () => print('<span class="o-dim">Not today. Try</span> cat software.ts'),
   };
-  const alias = { ll: 'ls', dir: 'ls', email: 'mail', contact: 'cd contact', film: 'cd film', music: 'cd music', experience: 'cd experience', education: 'cd education', nano: 'vim', emacs: 'vim', code: 'cat software.ts', portrait: 'img2txt', man: 'help', '?': 'help', home: 'cd ~', logout: 'exit' };
+  const alias = { ll: 'ls', dir: 'ls', email: 'mail', contact: 'cd contact', games: 'cd games', film: 'cd film', music: 'cd music', experience: 'cd experience', education: 'cd education', nano: 'vim', emacs: 'vim', code: 'cat software.ts', portrait: 'img2txt', man: 'help', '?': 'help', home: 'cd ~', logout: 'exit' };
 
   const run = async (raw) => {
     const line = raw.trim();

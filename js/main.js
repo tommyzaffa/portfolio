@@ -569,7 +569,7 @@
   /* ---------------------------------------------------------- project index */
   const tree = $('[data-tree]');
   if (tree && 'IntersectionObserver' in window) {
-    const links = $$('a', tree);
+    const links = $$('li a', tree);
     const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
     const io = new IntersectionObserver((entries) => {
       entries.forEach(en => {

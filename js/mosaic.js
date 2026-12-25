@@ -77,7 +77,7 @@
   }
 
   /* ----------------------------------------------- one tile per beat */
-  const beats = [cyclers[0], covers, cyclers[1], covers].filter(Boolean);
+  const beats = [cyclers[0], cyclers[1], covers, cyclers[3], cyclers[2], covers].filter(Boolean);
   let b = 0, timer = 0, visible = false, live = false;
   const beat = () => { beats[b % beats.length](); b++; };
   const run = () => { if (live && !timer && visible && !reduce && !document.hidden) timer = setInterval(beat, 2300); };
