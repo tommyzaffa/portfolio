@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Software · Thomas Zaffalon</title>
-  <meta name="description" content="Websites, web apps and live event systems by Thomas Zaffalon: festival ticketing, live translated captions, an internal studio platform and client sites.">
+  <meta name="description" content="Websites, web apps, live event systems and two browser games by Thomas Zaffalon: festival ticketing, live translated captions and client sites.">
   <meta name="author" content="Thomas Zaffalon">
   <meta name="keywords" content="Thomas Zaffalon, web developer, websites, web apps, Supabase, Next.js, Stripe, live captions, Merge Film Festival, PoPaCi Studio, Stecco the Stickman, Echo Maze, browser games, Lugano">
   <meta name="theme-color" content="#0b1222">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Thomas Zaffalon">
   <meta property="og:title" content="Software · Thomas Zaffalon">
-  <meta property="og:description" content="Websites, web apps and live event systems by Thomas Zaffalon: festival ticketing, live translated captions, an internal studio platform and client sites.">
+  <meta property="og:description" content="Websites, web apps, live event systems and two browser games by Thomas Zaffalon: festival ticketing, live translated captions and client sites.">
   <meta property="og:url" content="https://www.tommyzaffa.com/software/">
   <meta property="og:image" content="https://www.tommyzaffa.com/images/og/apps.jpg">
   <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
   <meta property="og:locale" content="en">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Software · Thomas Zaffalon">
-  <meta name="twitter:description" content="Websites, web apps and live event systems by Thomas Zaffalon: festival ticketing, live translated captions, an internal studio platform and client sites.">
+  <meta name="twitter:description" content="Websites, web apps, live event systems and two browser games by Thomas Zaffalon: festival ticketing, live translated captions and client sites.">
   <meta name="twitter:image" content="https://www.tommyzaffa.com/images/og/apps.jpg">
 
   <script type="application/ld+json">
@@ -50,7 +50,7 @@
       "@type": "CollectionPage",
       "name": "Software · Thomas Zaffalon",
       "url": "https://www.tommyzaffa.com/software/",
-      "description": "Websites, web apps and live event systems by Thomas Zaffalon: festival ticketing, live translated captions, an internal studio platform and client sites.",
+      "description": "Websites, web apps, live event systems and two browser games by Thomas Zaffalon: festival ticketing, live translated captions and client sites.",
       "inLanguage": "en",
       "author": {
         "@id": "https://www.tommyzaffa.com/#person"
@@ -109,14 +109,14 @@
           {
             "@type": "ListItem",
             "position": 9,
-            "name": "Pasta Lovers",
-            "url": "https://pastalovers.com.au"
+            "name": "Echo Maze",
+            "url": "https://echomaze.tommyzaffa.com"
           },
           {
             "@type": "ListItem",
             "position": 10,
-            "name": "Echo Maze",
-            "url": "https://echomaze.tommyzaffa.com"
+            "name": "Pasta Lovers",
+            "url": "https://pastalovers.com.au"
           },
           {
             "@type": "ListItem",
@@ -161,7 +161,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Geist+Mono:wght@300..500&amp;family=Instrument+Serif:ital@0;1&amp;family=Caveat:wght@400..700&amp;display=swap">
-  <link rel="stylesheet" href="/css/main.css?v=30">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&amp;text=SteckohiPlaymn%20TCEO&amp;display=swap">
+  <link rel="stylesheet" href="/css/main.css?v=31">
   <script>document.documentElement.classList.replace('no-js', 'js');
   /* WebKit (Safari, every iOS browser) holds the new page back during a cross-page view
      transition and shows its hero already half animated: there, pages change without one */
@@ -174,6 +175,7 @@
     <a class="hdr__mark" href="/" aria-label="Thomas Zaffalon, home"><span class="hdr__rec" aria-hidden="true"></span>Thomas Zaffalon</a>
     <nav class="hdr__nav" aria-label="Main">
       <a href="/software/" aria-current="page" data-scramble><span data-scramble-text>Software</span><sup>01</sup></a>
+      <a href="/software/#games" data-scramble><span data-scramble-text>Games</span><svg class="hdr__play" viewBox="0 0 7 8" aria-hidden="true"><path d="M0 0 7 4 0 8Z"/></svg></a>
       <a href="/film/" data-scramble><span data-scramble-text>Film</span><sup>02</sup></a>
       <span class="hdr__sep" aria-hidden="true"></span>
       <a href="/experience/" data-scramble><span data-scramble-text>Experience</span><sup>03</sup></a>
@@ -190,6 +192,7 @@
       <p class="label">Work</p>
       <ul class="menu__list">
         <li><a href="/software/" aria-current="page" style="--i:0">Software<span>01</span></a></li>
+        <li><a href="/software/#games" style="--i:.5">Games<span><svg class="hdr__play" viewBox="0 0 7 8" aria-hidden="true"><path d="M0 0 7 4 0 8Z"/></svg></span></a></li>
         <li><a href="/film/" style="--i:1">Film<span>02</span></a></li>
       </ul>
     </div>
@@ -253,6 +256,7 @@
           <li><a href="#sara-aliscioni" style="--a:#e8e8e8">sara-aliscioni</a></li>
           <li><a href="#la-brace" style="--a:#d2482c">la-brace</a></li>
           <li><a href="#stecco-the-stickman" style="--a:#ff6fb1">stecco-the-stickman</a></li>
+          <li><a href="#echo-maze" style="--a:#5fd1c1">echo-maze</a></li>
           <li><a href="#more" style="--a:var(--fg)">more/</a></li>
         </ol>
         <p class="tree__sub">Client websites, tools for the companies I work with, and three things for myself.</p>
@@ -472,38 +476,46 @@
           </div>
         </article>
 
-        <!-- 08 -->
-        <article class="proj" id="stecco-the-stickman" style="--a:#ff6fb1" data-reveal>
-          <div class="proj__glow" aria-hidden="true"></div>
-          <header class="proj__head">
-            <p class="proj__n"><span class="dot"></span>08 · Game</p>
-            <h2 class="proj__t">Stecco the Stickman</h2>
-            <p class="proj__type">Browser game<br>2026</p>
-          </header>
-          <div class="proj__vis">
-            <figure class="win" data-tilt-in><div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>stecco.tommyzaffa.com</span></div><div class="win__img"><img src="/images/shots/stecco.webp" alt="Stecco the Stickman, the village fair chapter: a pencil-drawn square with a Ferris wheel and coloured bunting" width="2000" height="1250" loading="lazy"></div></figure>
-          </div>
-          <div class="proj__body">
-            <div>
-              <p class="proj__d">A first-person game set in San Scribblio, a village drawn in pencil where it is always Tuesday. You are Stecco, a stickman whose best friend owes a bottle cap to a gang of highlighters.</p>
-              <div class="proj__links" style="margin-top:26px"><a class="go" href="https://stecco.tommyzaffa.com" target="_blank" rel="noopener" data-cursor="Play">stecco.tommyzaffa.com <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
-            </div>
-            <dl class="facts">
-              <div><dt>Play</dt><dd>Ten chapters of about ten minutes and an epilogue · English and Italian · Desktop and phone · Three-minute demo, no account needed</dd></div>
-              <div><dt>Built</dt><dd>A different kind of paper and a new mechanic in every chapter: a detective case, a dinner date, a car with no engine, a pub quiz · Drawings, animation, sound and music all generated in code</dd></div>
-              <div><dt>Stack</dt><dd>Three.js · TypeScript · Web Audio · Vite · Firebase</dd></div>
-            </dl>
-          </div>
-        </article>
-
       </div>
     </div>
+
+    <!-- GAMES -->
+    <section class="games" id="games">
+      <header class="sec-head">
+        <h2 class="sec-head__t"><span data-split="chars">Games</span></h2>
+        <p class="sec-head__m" data-reveal>Two games I made on my own. They open in the browser, nothing to install.</p>
+      </header>
+      <div class="games__in">
+      <span class="gm__at" id="stecco-the-stickman"></span>
+      <article class="gm gm--st" data-gm data-paper="dots" data-cues='[{"t":0,"p":"#f7f3ea","i":"#1f1b2a","a2":"#d8412f","paper":"dots","cap":"Chapter 7 · The Village Fair"},{"t":2.5,"p":"#1d1f24","i":"#f0ebe0","a2":"#ff5fa8","paper":"chalk","cap":"Chapter 2 · The Parallelepiped"},{"t":5,"p":"#f5efe1","i":"#231d2b","a2":"#cd5a26","paper":"graph","cap":"Chapter 6 · Home Delivery"},{"t":7.5,"p":"#d6c09b","i":"#221a14","a2":"#2b46d8","paper":"kraft","cap":"Chapter 4 · The Black Market"},{"t":10,"p":"#1d1c21","i":"#f0ebe0","a2":"#e4f03a","paper":"chalk","cap":"Chapter 2 · The Highlighters"}]'>
+        <p class="gm__top"><span>Browser game · 2026</span><span data-gm-cap>Chapter 7 · The Village Fair</span></p>
+        <h3 class="gm__t">Stecco <small>the Stickman</small></h3>
+        <div class="gm__txt">
+          <p class="gm__d">A first-person game in a village drawn in pencil, where it is always Tuesday. Every chapter is a different sheet of paper with something else to do: a fair, a dance floor, a car with no engine.</p>
+          <a class="gm__go" href="https://stecco.tommyzaffa.com" target="_blank" rel="noopener" data-cursor="Play">Play Stecco <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <ul class="gm__f"><li>Ten chapters and an epilogue</li><li>English and Italian</li><li>Desktop and phone</li><li>Three-minute demo, no account needed</li><li>Drawings, animation, sound and music generated in code</li><li>Three.js · TypeScript · Web Audio · Firebase</li></ul>
+        </div>
+        <div class="gm__vis"><div class="gm__clip"><video data-src="/video/stecco.mp4" poster="/video/stecco.webp" width="960" height="540" muted loop playsinline preload="none" aria-label="Clips from five scenes of Stecco the Stickman"></video><button class="gm__pp" type="button">Pause</button></div></div>
+      </article>
+      <span class="gm__at" id="echo-maze"></span>
+      <article class="gm gm--em" data-gm data-cues='[{"t":0,"p":"#bfe3d6","i":"#1d1033","a2":"#2f8f98","b2":"#ff4b33","cap":"Zone 1 · Understage"},{"t":2.5,"p":"#ffbe2e","i":"#2c0a2b","a2":"#e8542c","b2":"#0a7f8c","cap":"Zone 2 · The Pipes"},{"t":4.867,"p":"#ff9fb4","i":"#1b0f4a","a2":"#a02a86","b2":"#c9f227","cap":"Zone 3 · The Waxworks"},{"t":7.367,"p":"#6a86fa","i":"#0c0a2e","a2":"#3f58dd","b2":"#ffd21f","cap":"Zone 4 · The Strings"},{"t":9.7,"p":"#101014","i":"#f4f1ea","a2":"#5b5b6e","b2":"#e6ff2e","cap":"Zone 5 · Static"}]'>
+        <p class="gm__top"><span>Browser game · 2026</span><span data-gm-cap>Zone 1 · Understage</span></p>
+        <h3 class="gm__t"><span class="sr">Echo Maze</span><svg viewBox="-1.3 -1.3 50.05 8.6" aria-hidden="true"><path d="M3.6 0L0 0L0 6L3.6 6M0 3L2.9 3M9.35 2A2 2 0 0 0 5.35 2L5.35 4A2 2 0 0 0 9.35 4M11.1 0L11.1 6M15.1 0L15.1 6M11.1 3L15.1 3M16.85 2A2 2 0 0 1 20.85 2L20.85 4A2 2 0 0 1 16.85 4ZM25.6 6L25.6 0L28.1 3.4L30.6 0L30.6 6M32.35 6L32.35 2A2 2 0 0 1 36.35 2L36.35 6M32.35 4L36.35 4M38.1 0L42.1 0L38.1 6L42.1 6M47.45 0L43.85 0L43.85 6L47.45 6M43.85 3L46.75 3" stroke="var(--p)" stroke-width="2.35"/><path d="M3.6 0L0 0L0 6L3.6 6M0 3L2.9 3M9.35 2A2 2 0 0 0 5.35 2L5.35 4A2 2 0 0 0 9.35 4M11.1 0L11.1 6M15.1 0L15.1 6M11.1 3L15.1 3M16.85 2A2 2 0 0 1 20.85 2L20.85 4A2 2 0 0 1 16.85 4ZM25.6 6L25.6 0L28.1 3.4L30.6 0L30.6 6M32.35 6L32.35 2A2 2 0 0 1 36.35 2L36.35 6M32.35 4L36.35 4M38.1 0L42.1 0L38.1 6L42.1 6M47.45 0L43.85 0L43.85 6L47.45 6M43.85 3L46.75 3" stroke="var(--i)" stroke-width="1.7"/><path d="M3.6 0L0 0L0 6L3.6 6M0 3L2.9 3M9.35 2A2 2 0 0 0 5.35 2L5.35 4A2 2 0 0 0 9.35 4M11.1 0L11.1 6M15.1 0L15.1 6M11.1 3L15.1 3M16.85 2A2 2 0 0 1 20.85 2L20.85 4A2 2 0 0 1 16.85 4ZM25.6 6L25.6 0L28.1 3.4L30.6 0L30.6 6M32.35 6L32.35 2A2 2 0 0 1 36.35 2L36.35 6M32.35 4L36.35 4M38.1 0L42.1 0L38.1 6L42.1 6M47.45 0L43.85 0L43.85 6L47.45 6M43.85 3L46.75 3" stroke="var(--p)" stroke-width="1.0"/><path d="M3.6 0L0 0L0 6L3.6 6M0 3L2.9 3M9.35 2A2 2 0 0 0 5.35 2L5.35 4A2 2 0 0 0 9.35 4M11.1 0L11.1 6M15.1 0L15.1 6M11.1 3L15.1 3M16.85 2A2 2 0 0 1 20.85 2L20.85 4A2 2 0 0 1 16.85 4ZM25.6 6L25.6 0L28.1 3.4L30.6 0L30.6 6M32.35 6L32.35 2A2 2 0 0 1 36.35 2L36.35 6M32.35 4L36.35 4M38.1 0L42.1 0L38.1 6L42.1 6M47.45 0L43.85 0L43.85 6L47.45 6M43.85 3L46.75 3" stroke="var(--i)" stroke-width="0.42"/></svg></h3>
+        <div class="gm__txt">
+          <p class="gm__d">A metroidvania that looks like a screen print. Every time you fall, a press prints you again, and the old you gets back up and comes looking for you.</p>
+          <a class="gm__go" href="https://echomaze.tommyzaffa.com" target="_blank" rel="noopener" data-cursor="Play">Play Echo Maze <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5 8.5 1.5M3 1.5h5.5V7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <ul class="gm__f"><li>A new maze every run, about fifty rooms</li><li>Five zones, each with its own boss</li><li>Desktop and phone, gamepads work too</li><li>English, Italian, French and German</li><li>Every drawing and sound made in code, films included</li><li>Canvas · WebGL · Web Audio · vanilla JavaScript</li></ul>
+        </div>
+        <div class="gm__vis"><div class="gm__clip"><video data-src="/video/echomaze.mp4" poster="/video/echomaze.webp" width="960" height="540" muted loop playsinline preload="none" aria-label="Clips from the five zones of Echo Maze"></video><button class="gm__pp" type="button">Pause</button></div></div>
+      </article>
+      </div>
+    </section>
 
     <!-- MORE -->
     <section class="more" id="more">
       <header class="sec-head">
         <h2 class="sec-head__t"><span data-split="chars">More</span></h2>
-        <p class="sec-head__m" data-reveal>Smaller sites and two personal projects.</p>
+        <p class="sec-head__m" data-reveal>Smaller sites and my first app.</p>
       </header>
       <div class="more__grid">
         <a class="mcard" href="https://pastalovers.com.au" target="_blank" rel="noopener" style="--a:#f2a71b" data-cursor="Visit" data-reveal>
@@ -511,32 +523,27 @@
           <div class="mcard__head"><h3 class="mcard__t">Pasta Lovers</h3><span class="label mcard__k"><span class="dot"></span>Australia</span></div>
           <p class="mcard__d">Fresh pasta restaurant. A new site on top of their existing Wix ordering, which kept working.</p>
         </a>
-        <a class="mcard" href="https://echomaze.tommyzaffa.com" target="_blank" rel="noopener" style="--a:#5fd1c1;--d:80ms" data-cursor="Play" data-reveal>
-          <div class="mcard__img" data-url="echomaze.tommyzaffa.com"><img src="/images/shots/echomaze.webp" alt="Echo Maze start screen" width="1400" height="875" loading="lazy"></div>
-          <div class="mcard__head"><h3 class="mcard__t">Echo Maze</h3><span class="label mcard__k"><span class="dot"></span>Browser game</span></div>
-          <p class="mcard__d">My first game. A metroidvania where, every time you fall, the old you gets back up and comes looking for you.</p>
-        </a>
-        <a class="mcard" href="https://samuelrhawibynursel.com" target="_blank" rel="noopener" style="--a:#b48a5a;--d:160ms" data-cursor="Visit" data-reveal>
+        <a class="mcard" href="https://samuelrhawibynursel.com" target="_blank" rel="noopener" style="--a:#b48a5a;--d:80ms" data-cursor="Visit" data-reveal>
           <div class="mcard__img" data-url="samuelrhawibynursel.com"><img src="/images/shots/samuel.webp" alt="Samuel Rhawi By Nursel website" width="2000" height="1250" loading="lazy"></div>
           <div class="mcard__head"><h3 class="mcard__t">Samuel Rhawi</h3><span class="label mcard__k"><span class="dot"></span>Boutique, Lugano</span></div>
           <p class="mcard__d">Leather goods and luxury clothing. The Swiss home of the Samuel Rhawi maison.</p>
         </a>
-        <a class="mcard" href="https://www.ondustattoo.ink" target="_blank" rel="noopener" style="--a:#e2261c" data-cursor="Visit" data-reveal>
+        <a class="mcard" href="https://www.ondustattoo.ink" target="_blank" rel="noopener" style="--a:#e2261c;--d:160ms" data-cursor="Visit" data-reveal>
           <div class="mcard__img" data-url="ondustattoo.ink"><img src="/images/shots/ondus.webp" alt="Ondus Tattoo website" width="2000" height="1250" loading="lazy"></div>
           <div class="mcard__head"><h3 class="mcard__t">Ondus Tattoo</h3><span class="label mcard__k"><span class="dot"></span>Studio, Lugano</span></div>
           <p class="mcard__d">Tattoo and piercing studio. My first client.</p>
         </a>
-        <a class="mcard" href="https://www.popaci.com" target="_blank" rel="noopener" style="--a:#d9d9d9;--d:80ms" data-cursor="Visit" data-reveal>
+        <a class="mcard" href="https://www.popaci.com" target="_blank" rel="noopener" style="--a:#d9d9d9" data-cursor="Visit" data-reveal>
           <div class="mcard__img" data-url="popaci.com"><img src="/images/shots/popaci.webp" alt="PoPaCi website" width="2000" height="1250" loading="lazy"></div>
           <div class="mcard__head"><h3 class="mcard__t">PoPaCi</h3><span class="label mcard__k"><span class="dot"></span>Production company</span></div>
           <p class="mcard__d">Site for the company founded by former CISA classmates. Part of my CTO role.</p>
         </a>
-        <a class="mcard" href="https://www.ristoranteppdafabio.it" target="_blank" rel="noopener" style="--a:#c8282e;--d:160ms" data-cursor="Visit" data-reveal>
+        <a class="mcard" href="https://www.ristoranteppdafabio.it" target="_blank" rel="noopener" style="--a:#c8282e;--d:80ms" data-cursor="Visit" data-reveal>
           <div class="mcard__img" data-url="ristoranteppdafabio.it"><img src="/images/shots/prontopizza.webp" alt="Pronto Pizza da Fabio website" width="2000" height="1250" loading="lazy"></div>
           <div class="mcard__head"><h3 class="mcard__t">Pronto Pizza da Fabio</h3><span class="label mcard__k"><span class="dot"></span>Restaurant</span></div>
           <p class="mcard__d">A long-running pizzeria with no website before this one. The first site I shipped.</p>
         </a>
-        <a class="mcard" href="https://tommyzaffa.github.io/weathaff/" target="_blank" rel="noopener" style="--a:#4f7cff" data-cursor="Open" data-reveal>
+        <a class="mcard" href="https://tommyzaffa.github.io/weathaff/" target="_blank" rel="noopener" style="--a:#4f7cff;--d:160ms" data-cursor="Open" data-reveal>
           <div class="mcard__img" data-url="tommyzaffa.github.io/weathaff"><img src="/images/shots/weathaff.webp" alt="WeathAff install screen" width="2000" height="1250" loading="lazy"></div>
           <div class="mcard__head"><h3 class="mcard__t">WeathAff</h3><span class="label mcard__k"><span class="dot"></span>PWA</span></div>
           <p class="mcard__d">Weather app you install from the browser. My first app.</p>
@@ -592,7 +599,8 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js" crossorigin="anonymous" defer></script>
-  <script src="/js/term.js?v=30" defer></script>
-  <script src="/js/main.js?v=30" defer></script>
+  <script src="/js/term.js?v=31" defer></script>
+  <script src="/js/main.js?v=31" defer></script>
+  <script src="/js/games.js?v=31" defer></script>
 </body>
 </html>

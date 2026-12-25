@@ -36,8 +36,10 @@
       tasks.add(t => lenis.raf(t));
     } catch (e) { lenis = null; }
   }
+  /* Lenis already counts the element's own scroll-margin-top */
+  const under = (el) => (parseFloat(getComputedStyle(el).scrollMarginTop) ? 0 : -88);
   const scrollToEl = (el) => {
-    if (lenis) lenis.scrollTo(el, { offset: -88, duration: 1.4 });
+    if (lenis) lenis.scrollTo(el, { offset: under(el), duration: 1.4 });
     else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
   };
   d.addEventListener('click', (e) => {
@@ -54,7 +56,7 @@
   });
   if (location.hash && lenis) {
     const el = d.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (el) setTimeout(() => lenis.scrollTo(el, { offset: -88, immediate: true }), 60);
+    if (el) setTimeout(() => lenis.scrollTo(el, { offset: under(el), immediate: true }), 60);
   }
 
   /* ------------------------------------------------------------------ header */
