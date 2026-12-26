@@ -22,8 +22,8 @@
   const FPS = 24, TOTAL = 40; /* seconds for one pass at normal speed */
 
   /* ---------------------------------------------------------- the works */
-  const works = [...document.querySelectorAll('.films .film')].map((a) => {
-    const t = a.querySelector('.film__t');
+  const works = [...document.querySelectorAll('.films .film:not(.film--duo), .films .duo__f')].map((a) => {
+    const t = a.querySelector('.film__t, .duo__t');
     const img = a.querySelector('.film__poster img');
     const laurels = [...a.querySelectorAll('.laurel span')].map((s) => {
       const k = s.querySelector('b');
@@ -35,9 +35,9 @@
     return {
       id: a.id,
       title: t ? t.textContent.replace(/\s+/g, ' ').trim() : a.id,
-      img: img ? img.getAttribute('src') : null,
-      year: k[0] || '',
-      kind: k[1] || '',
+      img: a.dataset.poster || (img ? img.getAttribute('src') : null),
+      year: a.dataset.when || k[0] || '',
+      kind: a.dataset.kind || k[1] || '',
       laurels,
       play: a.querySelector('[data-play]'),
       link: a.querySelector('.film__cta a[href^="http"]'),
