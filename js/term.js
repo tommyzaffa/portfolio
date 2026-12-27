@@ -138,7 +138,7 @@
     },
     cat: (a) => {
       if (a === 'software.ts') return print(CODE);
-      if (a === 'README.md' || a === 'readme') return print('<span class="o-acc"># software</span>\nClient websites, tools for the companies I work with,\nand my first app. Scroll down, or type <span class="o-acc">ls</span>.');
+      if (a === 'README.md' || a === 'readme') return print('<span class="o-acc"># software</span>\nClient websites and tools for the companies\nI work with. Scroll down, or type <span class="o-acc">ls</span>.');
       if (a && /portrait/.test(a)) return print('<span class="o-dim">binary file. try</span> img2txt');
       print(`<span class="o-err">cat: ${esc(a || '')}: No such file or directory</span>`);
     },
