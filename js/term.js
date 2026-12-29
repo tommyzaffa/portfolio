@@ -96,7 +96,7 @@
   const history = [];
   const CODE = `<span class="o-pur">export const</span> <span class="o-hi">thomas</span> = {
   based: <span class="o-ok">"Lugano, CH"</span>,
-  roles: [<span class="o-ok">"Web developer, Digitam"</span>, <span class="o-ok">"CTO, PoPaCi"</span>, <span class="o-ok">"CTO, Merge Film Festival"</span>],
+  roles: [<span class="o-ok">"Web developer, Digitam"</span>, <span class="o-ok">"CTO, Merge Film Festival"</span>],
   studying: <span class="o-ok">"BSc Informatics, USI"</span>,
   stack: [<span class="o-ok">"TypeScript"</span>, <span class="o-ok">"Next.js"</span>, <span class="o-ok">"Supabase"</span>, <span class="o-ok">"Stripe"</span>],
   alsoMakes: <span class="o-ok">"short films"</span>,

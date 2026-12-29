@@ -33,11 +33,11 @@
     badges = els.map((el, i) => {
       const bw = el.offsetWidth;
       const bh = el.offsetHeight;
-      /* on phones the dark strap goes left, where it crosses the name in the header */
-      const ax = (mobile ? [0.5, 0.21, 0.75][i] : +el.dataset.anchor) * W;
+      /* on phones both straps hang between the name and the menu button in the header */
+      const ax = (mobile ? [0.44, 0.76][i] : +el.dataset.anchor) * W;
       const ay = -40;
       const room = mobile ? root.querySelector('.ly__head').offsetTop - bh - ay - 40 : 0;
-      const L = mobile ? Math.max(70, room * [0.95, 0.62, 0.78][i]) : (+el.dataset.len || 180) * scale + 40;
+      const L = mobile ? Math.max(70, room * [0.92, 0.7][i]) : (+el.dataset.len || 180) * scale + 40;
       const seg = L / SEG;
       /* first time in, the strap is lowered from above the screen */
       const enter = !ready && !reduce;
